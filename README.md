@@ -1,6 +1,6 @@
 # Drupal Module Development
 
-This repository contains custom Drupal modules developed from scratch as part of an internship program at Etiya. The project focuses on data integration, content importing, and event management on the Drupal CMS, developed collaboratively with a team.
+This repository contains custom Drupal modules I developed from scratch during my internship at Etiya, with guidance from Etiya developers. The project focuses on data integration, content importing, and event management on the Drupal CMS.
 
 These modules are designed to fetch data from external services, streamline content importation, and handle event registration processes in alignment with corporate requirements.
 
@@ -41,4 +41,4 @@ drush en custom_phone_importer news_importer event_registration -y
 4. Configure the necessary service endpoints and settings through the Drupal configuration interface.
 
 ## Developers
-This project was developed by Mehmet Gökgül and team members during the Etiya internship program.
+Developed by Mehmet Gökgül during the Etiya internship program, with guidance from Etiya developers.
