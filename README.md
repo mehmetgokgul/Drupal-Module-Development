@@ -6,12 +6,15 @@ These modules fetch news content from an external service and handle event regis
 
 ## Developed Modules
 
-The project consists of two custom modules:
+The project consists of three custom modules:
 
-### 1. News Importer (`news_importer`)
+### 1. Custom Phone Importer (`custom_phone_importer`)
+A data integration module that fetches phone and contact information from external services and securely integrates it into the Drupal system. It ensures that data coming from external sources is processed and stored systematically.
+
+### 2. News Importer (`news_importer`)
 An integration module that periodically retrieves news content from various external sources or APIs and automatically maps and imports them into the corresponding content types within Drupal.
 
-### 2. Event Registration (`event_registration`)
+### 3. Event Registration (`event_registration`)
 A module dedicated to managing the end-to-end event registration workflow. It provides a registration form that validates phone number (11 digits), email, and first/last name, and stores registrations for listing and editing. There is no quota or capacity check.
 
 ## Key Features
@@ -30,11 +33,11 @@ A module dedicated to managing the end-to-end event registration workflow. It pr
    ```
    git clone https://github.com/mehmetgokgul/Drupal-Module-Development.git
    ```
-2. Move the module folders (news_importer, event_registration) to the web/modules/custom directory of your Drupal project.
+2. Move the module folders (custom_phone_importer, news_importer, event_registration) to the web/modules/custom directory of your Drupal project.
 
 3. Enable the modules via the Drupal administrative interface (Admin -> Extend) or by using Drush:
    ```
-   drush en news_importer event_registration -y
+   drush en custom_phone_importer news_importer event_registration -y
    ```
 4. Configure the necessary service endpoints and settings through the Drupal configuration interface.
 
