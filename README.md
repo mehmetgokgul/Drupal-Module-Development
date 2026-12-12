@@ -2,11 +2,11 @@
 
 This repository contains custom Drupal modules I developed from scratch during my internship at Etiya, with guidance from Etiya developers. The project focuses on data integration, content importing, and event management on the Drupal CMS.
 
-These modules are designed to fetch data from external services, streamline content importation, and handle event registration processes in alignment with corporate requirements.
+These modules fetch news content from an external service and handle event registration on the Drupal CMS.
 
 ## Developed Modules
 
-The project consists of three main modules that complement each other:
+The project consists of three custom modules:
 
 ### 1. Custom Phone Importer (`custom_phone_importer`)
 A data integration module that fetches phone and contact information from external services and securely integrates it into the Drupal system. It ensures that data coming from external sources is processed and stored systematically.
@@ -15,7 +15,7 @@ A data integration module that fetches phone and contact information from extern
 An integration module that periodically retrieves news content from various external sources or APIs and automatically maps and imports them into the corresponding content types within Drupal.
 
 ### 3. Event Registration (`event_registration`)
-A module dedicated to managing the end-to-end event registration workflow. It handles attendee registrations, quota management, and stores event-related data in accordance with corporate business rules.
+A module dedicated to managing the end-to-end event registration workflow. It provides a registration form that validates phone number (11 digits), email, and first/last name, and stores registrations for listing and editing. There is no quota or capacity check.
 
 ## Key Features
 * **External Service Integration:** Secure data communication and retrieval from external APIs and RESTful services.
@@ -31,13 +31,14 @@ A module dedicated to managing the end-to-end event registration workflow. It ha
 
 1. Clone this repository:
    ```
-   git clone [https://github.com/mehmetgokgul/Drupal-Module-Development.git](https://github.com/mehmetgokgul/Drupal-Module-Development.git)
+   git clone https://github.com/mehmetgokgul/Drupal-Module-Development.git
+   ```
 2. Move the module folders (custom_phone_importer, news_importer, event_registration) to the web/modules/custom directory of your Drupal project.
 
 3. Enable the modules via the Drupal administrative interface (Admin -> Extend) or by using Drush:
-```
-drush en custom_phone_importer news_importer event_registration -y
-```
+   ```
+   drush en custom_phone_importer news_importer event_registration -y
+   ```
 4. Configure the necessary service endpoints and settings through the Drupal configuration interface.
 
 ## Developers
