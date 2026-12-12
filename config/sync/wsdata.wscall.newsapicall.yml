@@ -9,6 +9,6 @@ wsdecoder: custom_news_decoder
 wsencoder: WSEncoderString
 options:
   newsapi:
-    path: 'top-headlines?country=us&apiKey=194d42921b824566b554cfc2ccfa02a6'
+    path: 'top-headlines?country=us&apiKey=YOUR_API_KEY'
     method: get
     expires: '1'
